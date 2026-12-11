@@ -1,8 +1,10 @@
-# CarePulse: Hospital SQL Analysis
+# Ward to Wallet: Hospital SQL Analysis
 
-I built this project to practice SQL on a real-style business problem. The idea was simple: if I was the data analyst at a hospital, what would the administrator want to know, and can I answer it with SQL?
+Where does a hospital make money, and where does it leak?
 
-The data is a small sample database that I loaded into MySQL. It has 30 patients and 50 appointments, so the numbers are not real hospital figures. What matters here is the way I asked the questions and found the answers.
+Most SQL practice projects stop at "show me all rows where...". I wanted to ask a harder question: if I was the hospital's data analyst, where would I tell the administrator the money is coming from, and where is it going missing? This project follows the money from the ward to the wallet using MySQL.
+
+The data is a small sample database with 30 patients and 50 appointments, so the numbers are not real hospital figures. What matters here is the way I asked the questions and found the answers.
 
 ## What the database looks like
 
